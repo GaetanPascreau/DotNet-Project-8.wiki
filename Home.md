@@ -15,4 +15,9 @@
 - Concurency handling was managed by adding a RowVersion property (with a [Timestamp] annotation and a byte[] type) to the ConsultantCalendar class => each time a consultantCalendar is modified the RowVersion's value is updated, so if 2 users want to update the same ConsultantCalendar entry, once it has been modified by the first one, it is not available for modification by the second one.
 
 
-- to test concurrency handling:
+- to test concurrency handling: 
+     - we need to simulate connection to the application by to different users. One user (test1) is using Google Chrome as browser, the other one (test2) is using Mozilla Firefox.
+     - They both log in, the select the same Consultant in the list (ex: consultant 1 = Jessica Wally) and they look at the same schedule (ex: Friday, June 30th 2023 at 2pm).
+     - user Test1 books the appointment first (with success), while user 2 is still looking at the different schedules. In the Database, the ConsultantCalendar gets updated : this schedule is marked as "not available" and the RowVersion is updated. A line is also Created in the Appointment table.
+     - Then, when user Test2 clicks on the same appointment just a few seconds later, he gets a message indicating "this schedule is no more available, please choose another one), and he's redirected to the page where he needs to choose the consultant. If he choose the same one, the schedule he was looking for a moment before is no more available (not visible) and indeed he needs to choose another one.
+     - This way, we handled concurrent booking of the same schedule.
