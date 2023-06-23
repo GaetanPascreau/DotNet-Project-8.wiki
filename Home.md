@@ -1,0 +1,13 @@
+ Functionnal and Technical documentation for  DotNet-Project-8
+
+
+- 1 User Interface, as a Single Page Application (SPA), an ASP.NET Core Web App (MVC) using .Net6.0, in a Docker container.
+- 1 microservice "appointmentservice" dedicated to booking appointments with consultants, containing 2 Docker containers, managed together with Docker-compose : 
+     - api-1 : an ASP.NEt Core Web Api based project, using .Net5.0
+     - sqlserver-1 : an SQL server database
+
+- We use Microsoft Identity for user Authentication and JWT for Authorization
+- We use the Repository pattern and thin Controllers
+- We use Swagger and Postman to test the API's endpoints
+- We use ApacheJMeter to test concurrency and load capacity
+- We use Full Calendar to display the dynamic calendar
