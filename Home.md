@@ -7,7 +7,7 @@
      - sqlserver-1 : an SQL server database
 
 - We use Microsoft Identity for user Authentication and JWT for Authorization
-- We use the Repository pattern and thin Controllers
+- We use the Repository pattern and thin Controllers, users see DTOs, not data from the db
 - We use Swagger and Postman to test the API's endpoints
 - We use ApacheJMeter to test concurrency and load capacity
 - We use Full Calendar to display the dynamic calendar
