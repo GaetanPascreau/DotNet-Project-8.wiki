@@ -11,3 +11,4 @@
 - We use Swagger and Postman to test the API's endpoints
 - We use ApacheJMeter to test concurrency and load capacity
 - We use Full Calendar to display the dynamic calendar
+- we use Http requests (with the javascript's Fetch() method) for the communication between the UI and the microservice
