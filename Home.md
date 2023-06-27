@@ -1,7 +1,11 @@
  Functionnal and Technical documentation for  DotNet-Project-8
 
 
-- 1 User Interface, as a Single Page Application (SPA), an ASP.NET Core Web App (MVC) using .Net6.0, in a Docker container.
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/313f0126-c24a-4c24-9628-d856fdd8d000)
+
+
+
+- 1 User Interface, as an ASP.NET Core Web App (MVC) using .Net6.0, in a Docker container.
 - 1 microservice "appointmentservice" dedicated to booking appointments with consultants, containing 2 Docker containers, managed together with Docker-compose : 
      - api-1 : an ASP.NEt Core Web Api based project, using .Net5.0
      - sqlserver-1 : an SQL server database
