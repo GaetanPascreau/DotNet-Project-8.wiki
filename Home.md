@@ -40,7 +40,7 @@ Here is an example of a load test for 3000 concurrent users for all the GET requ
 ### 2- Configuration of the HTTP Request :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/02cc6c35-f2ed-4bcb-8b64-fd76aa596161)
 
-3- Test result in an aggregate report :
+### 3- Test result in an aggregate report :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/00e6d548-df90-4604-bb94-dc459998bf23)
 
 ### 4- Test result in a Results Tree View :
@@ -55,7 +55,10 @@ Here is another example of a load test for 3000 concurrent users, for a GET requ
 
 ### 2- Configuration of the first HTTP Request :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/e864e94a-8759-43e9-b686-092a198e7e34)
+
+### 3- Extract the Bearer token from the body of the Response to the first HTTP Request
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/8ddc0d6d-46ec-455d-9437-8de48b7c05e0)
+
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/dae15498-22e7-4330-9d15-b483320c78cf)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/469bcaea-017a-4b7c-852d-9020853f77b7)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/a89289ea-8cbd-4f94-88dd-8f8c2cd088c9)
