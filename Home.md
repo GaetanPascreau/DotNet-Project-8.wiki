@@ -40,10 +40,10 @@ Here is an example of a load test for 3000 concurrent users for all the GET requ
 ### 2- Configuration of the HTTP Request :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/02cc6c35-f2ed-4bcb-8b64-fd76aa596161)
 
-### 3- Test result in an aggregate report :
+### 3- Test results in an aggregate report :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/00e6d548-df90-4604-bb94-dc459998bf23)
 
-### 4- Test result in a Results Tree View :
+### 4- Test results in a Results Tree View :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/08c109f0-39a3-4cf3-8c7c-f67dd308060a)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/324309c8-fd8b-41fd-a65e-680b28e21999)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/2acf886d-ff0a-4a65-8609-68e2007586b3)
@@ -60,8 +60,14 @@ Here is another example of a load test for 3000 concurrent users, for a GET requ
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/8ddc0d6d-46ec-455d-9437-8de48b7c05e0)
 
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/dae15498-22e7-4330-9d15-b483320c78cf)
+
+### 4- Configuration of the second HTTP Request :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/469bcaea-017a-4b7c-852d-9020853f77b7)
+
+### 5- Add the Bearer token in the Request's Headers :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/a89289ea-8cbd-4f94-88dd-8f8c2cd088c9)
+
+### 6- Test results in aggregate reports and Results Tree Views :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/52f7f83d-95fe-4c38-92ef-991681c580dc)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/232c5887-24c6-4078-a432-7d2bfb29bcdc)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/b3320a60-a1eb-410d-9421-6565bbd8604e)
