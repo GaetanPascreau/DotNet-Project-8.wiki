@@ -51,7 +51,8 @@ Here is an example of a load test for 3000 concurrent users for all the GET requ
 Here is another example of a load test for 3000 concurrent users, for a GET request that first necessitate the user to be logged in and authorized (through a bearer token) :
 
 ### 1- Configuration of the Thread group :
-![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/8a32a372-cb85-43b6-afce-a5204294657c)
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/793288fb-fe7a-45ea-8a36-f30516a106f5)
+
 ### 2- Configuration of the first HTTP Request :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/e864e94a-8759-43e9-b686-092a198e7e34)
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/8ddc0d6d-46ec-455d-9437-8de48b7c05e0)
