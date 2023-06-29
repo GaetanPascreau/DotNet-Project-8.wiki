@@ -1,7 +1,8 @@
  # Functionnal and Technical documentation for  DotNet-Project-8
 
-![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/23427979-61c2-477c-89da-61f151f09269)
+## 1) Application's architecture
 
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/b3b2c667-4ec6-49f2-b4bf-5d80f7b44cd4)
 
 
 
