@@ -26,3 +26,5 @@
      - user Test1 books the appointment first (with success), while user 2 is still looking at the different schedules. In the Database, the ConsultantCalendar gets updated : this schedule is marked as "not available" and the RowVersion is updated. A line is also Created in the Appointment table.
      - Then, when user Test2 clicks on the same appointment just a few seconds later, he gets a message indicating "this schedule is no more available, please choose another one), and he's redirected to the page where he needs to choose the consultant. If he choose the same one, the schedule he was looking for a moment before is no more available (not visible) and indeed he needs to choose another one.
      - This way, we handled concurrent booking of the same schedule.
+
+## 2) Application's load test report
