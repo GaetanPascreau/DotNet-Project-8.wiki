@@ -28,3 +28,5 @@
      - This way, we handled concurrent booking of the same schedule.
 
 ## 2) Application's load test report
+
+In order to test the different endpoints of the application, and to do a load test for up to 3000 concurrent users, we used **ApacheJMeter**, as a complement to Swagger and Postman.
