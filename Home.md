@@ -121,6 +121,7 @@ GET_ConsultantCalendars | 3000 | 972 | 68 | 4134 | 4633 | 4882 | 11 | 4974 | 0,0
 
 </html>
 
+
 **LEGEND :**
 * '#' Samples = number of users
 * Average = the average time of a set of result (in milliseconds)
@@ -132,6 +133,7 @@ GET_ConsultantCalendars | 3000 | 972 | 68 | 4134 | 4633 | 4882 | 11 | 4974 | 0,0
 * Throughput = number of requests per second.
 * Received KB/sec = The throughput measured in received kilobytes per second
 * Sent KB/sec = The throughput measured in sent kilobytes per second
+
 
 Here is a detailed example of a load test for 3000 concurrent users for all the GET requests :
 
