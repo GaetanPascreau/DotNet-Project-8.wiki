@@ -29,4 +29,9 @@
 
 ## 2) Application's load test report
 
+Web Performance and Load test functionality is no more available in Visual Studio (since VS2019).
 In order to test the different endpoints of the application, and to do a load test for up to 3000 concurrent users, we used **ApacheJMeter**, as a complement to Swagger and Postman.
+
+Here is an example of a load test for 3000 concurrent users for all the GET requests :
+
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/77173c32-0b1c-4db8-89ab-027ec69c2873)
