@@ -34,6 +34,7 @@ In order to test the different endpoints of the application, and to do a load te
 
 Here is the result from the load test using 3000 concurrent users :
 
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -109,7 +110,7 @@ GET_api_Consultants | 3000 | 1381 | 1431 | 2013 | 2052 | 2078 | 13 | 2103 | 0,00
 GET_api_Consultant_id | 3000 | 1256 | 1304 | 1945 | 2034 | 2072 | 17 | 2099 | 0,00% | 259,24646 | 57,98 | 33,67
 GET_Users/username | 3000 | 1078 | 1070 | 1817 | 1993 | 2061 | 23 | 2102 | 0,00% | 251,13009 | 55,18 | 35,81
   |   |   |   |   |   |   |   |   |   |   |   |  
-THREAD GROUP   2 : CalifornianHealth_flow_testing |   |   |   |   |   |   |   |   |   |  
+THREAD   GROUP 2 : CalifornianHealth_flow_testing |   |   |   |   |   |   |   |   |   |  
 Label | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Min | Max | Error % | Throughput | Received KB/sec | Sent KB/sec
 POST_api_Users_BearerToken | 3000 | 1187 | 69 | 4319 | 4689 | 4897 | 18 | 4996 | 0,00% | 365,00791 | 359,62 | 88,04
 GET_ConsultantCalendars | 3000 | 972 | 68 | 4134 | 4633 | 4882 | 11 | 4974 | 0,00% | 381,92234 | 7384,08 | 349,1
