@@ -121,8 +121,19 @@ GET_ConsultantCalendars | 3000 | 972 | 68 | 4134 | 4633 | 4882 | 11 | 4974 | 0,0
 
 </html>
 
+**LEGEND :**
+# Samples = number of users
+Average = the average time of a set of result (in milliseconds)
+Median =  the time in the middle of a set of result (in milliseconds)
+90% Line = 90% of the samples took no more than this time (in milliseconds)
+Min = the shortest time for the samples
+Max = the longest time for the samples
+% Error = the percent of requests with erors
+Throughput = number of requests per second.
+Received KB/sec = The throughput measured in received kilobytes per second
+Sent KB/sec = The throughput measured in sent kilobytes per second
 
-Here is an example of a load test for 3000 concurrent users for all the GET requests :
+Here is a detailed example of a load test for 3000 concurrent users for all the GET requests :
 
 ### 1- Configuration of the Thread group :
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/77173c32-0b1c-4db8-89ab-027ec69c2873)
