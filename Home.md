@@ -7,10 +7,10 @@
 
 - Starting from the monotithic application, we built 2 microservices :
 
-- 1 User Interface (CAlifornianHealthNewPortal), as an ASP.NET Core Web App (MVC) using .Net6.0, in a Docker container.
+- 1 User Interface (CalifornianHealthNewPortal), as an ASP.NET Core Web App (MVC) using .Net6.0, in a Docker container.
 - 1 service (appointmentservice) dedicated to booking appointments with consultants, containing 2 Docker containers, managed together using Docker-compose : 
-     * - api-1 : an ASP.NEt Core Web Api based project, using .Net5.0
-     * - sqlserver-1 : an SQL server database
+     *  api-1 : an ASP.NEt Core Web Api based project, using .Net5.0
+     *  sqlserver-1 : an SQL server database
 
 - We use Microsoft Identity for user Authentication and JWT for Authorization
 - We use the Repository pattern and thin Controllers, users see DTOs, not data from the db
