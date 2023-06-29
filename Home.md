@@ -36,3 +36,15 @@ Here is an example of a load test for 3000 concurrent users for all the GET requ
 
 ### 1- Configuration of the Thread group
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/77173c32-0b1c-4db8-89ab-027ec69c2873)
+
+2- Configuration of the HTTP Request :
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/02cc6c35-f2ed-4bcb-8b64-fd76aa596161)
+
+3- Test result in an aggregate report :
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/00e6d548-df90-4604-bb94-dc459998bf23)
+
+4- Test result in a Results Tree View :
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/08c109f0-39a3-4cf3-8c7c-f67dd308060a)
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/324309c8-fd8b-41fd-a65e-680b28e21999)
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/2acf886d-ff0a-4a65-8609-68e2007586b3)
+
