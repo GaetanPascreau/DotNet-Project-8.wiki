@@ -34,4 +34,5 @@ In order to test the different endpoints of the application, and to do a load te
 
 Here is an example of a load test for 3000 concurrent users for all the GET requests :
 
+### 1- Configuration of the Thread group
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/77173c32-0b1c-4db8-89ab-027ec69c2873)
