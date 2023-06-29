@@ -135,6 +135,8 @@ GET_ConsultantCalendars | 3000 | 972 | 68 | 4134 | 4633 | 4882 | 11 | 4974 | 0,0
 * Sent KB/sec = The throughput measured in sent kilobytes per second
 
 
+***
+
 Here is a detailed example of a load test for 3000 concurrent users for all the GET requests :
 
 ### 1- Configuration of the Thread group :
