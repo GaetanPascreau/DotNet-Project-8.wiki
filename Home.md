@@ -33,7 +33,8 @@
 
 Unit tests were conducted against all application's endpoints :
 
-![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/c6a4c9e1-d2bc-47eb-a5d2-b81d3d6b668e)
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/b1dbeba8-41b3-499f-a50b-6de6ed2de352)
+
 
 
 ## 3) Application's load test report
