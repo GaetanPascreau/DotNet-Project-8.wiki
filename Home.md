@@ -30,6 +30,9 @@
 
 
 ## 2) Application's unit test report
+
+Unit tests were conducted against all application's endpoints :
+
 ![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/c6a4c9e1-d2bc-47eb-a5d2-b81d3d6b668e)
 
 
