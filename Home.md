@@ -28,7 +28,11 @@
      - Then, when user Test2 clicks on the same appointment just a few seconds later, he gets a message indicating "this schedule is no more available, please choose another one), and he's redirected to the page where he needs to choose the consultant. If he choose the same one, the schedule he was looking for a moment before is no more available (not visible) and indeed he needs to choose another one.
      - This way, we handled concurrent booking of the same schedule.
 
-## 2) Application's load test report
+## 2) Application's unit test report
+![image](https://github.com/GaetanPascreau/DotNet-Project-8/assets/62143619/c6a4c9e1-d2bc-47eb-a5d2-b81d3d6b668e)
+
+
+## 3) Application's load test report
 
 Web Performance and Load test functionality is no more available in Visual Studio (since VS2019).
 In order to test the different endpoints of the application, and to do a load test for up to 3000 concurrent users, we used **ApacheJMeter**, as a complement to Swagger and Postman.
