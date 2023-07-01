@@ -16,7 +16,7 @@
 - We use the Repository pattern and thin Controllers, users see DTOs, not Data from the database
 - We use **Swagger** and **Postman** to test the API's endpoints
 - We use **ApacheJMeter** to test load capacities
-- We use **Full Calendar** to display the dynamic calendar
+- We use **Full Calendar** to display the dynamic calendar    [https://fullcalendar.io/](https://fullcalendar.io/)
 - we use **Http requests** (with the javascript's Fetch(uri) method) for the communication between the UI and the Appointment service
 - **Concurency conflicts handling** was managed by adding a **RowVersion property** (with a [Timestamp] annotation and a byte[] type) to the ConsultantCalendar class => each time a consultantCalendar is modified, the RowVersion's value is updated, so if 2 users want to book the same ConsultantCalendar entry, once it has been modified by the first one, it is not available for modification by the second one.
 
